@@ -3,13 +3,19 @@
 1) Install Node.js on Jenkins
 
     #sudo apt update
+    
     #sudo apt install -y curl git ca-certificates
+    
     #curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
+    
     #sudo apt install -y nodejs
    
   Verify:
+    
     #node -v
+    
     #npm -v
+    
     #git --version
 
 Note: Check the package.json file for the Angular version and accordingly install the Node.js version.
