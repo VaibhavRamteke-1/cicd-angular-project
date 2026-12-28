@@ -52,5 +52,3 @@ Note: To access the application from the browser, we need to allow in the angula
 7) To access the application from browser:
 
     #http://localhost:4000
-
-    
