@@ -10,26 +10,17 @@
     
     #sudo apt install -y nodejs
    
-  Verify:
+     Verify:
     
-    #node -v
+     #node -v
     
-    #npm -v
+     #npm -v
     
-    #git --version
+     #git --version
 
-Note: Check the package.json file for the Angular version and accordingly install the Node.js version.
+        Note: Check the package.json file for the Angular version and accordingly install the Node.js version.
 
 2) You do not need to install the dependencies below manually because package.json will be installed automatically when we run the pipeline.
-
-     Package							Installation
-    Angular CLI						npm ci
-    Angular Core					npm ci
-    TypeScript						npm ci
-    RxJS							    npm ci
-    Angular Build					npm ci
-    Vitest							  npm ci
-    Express						  	npm ci
 
 3) Install dependencies:
 
@@ -47,7 +38,7 @@ Note: Check the package.json file for the Angular version and accordingly instal
 
     #node dist/server/server.mjs
 
-Note: To access the application from the browser, we need to allow in the angular.json file in the section below.
+        Note: To access the application from the browser, we need to allow in the angular.json file in the section below.
 
 "security": {
   "allowedHosts": [
@@ -57,4 +48,4 @@ Note: To access the application from the browser, we need to allow in the angula
 
 7) To access the application from browser:
 
-    #http://localhost:4000
+    http://localhost:4000
