@@ -1,59 +1,56 @@
 # CicdAngularProject
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+1) Install Node.js on Jenkins
 
-## Development server
+    #sudo apt update
+    #sudo apt install -y curl git ca-certificates
+    #curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
+    #sudo apt install -y nodejs
+   
+  Verify:
+    #node -v
+    #npm -v
+    #git --version
 
-To start a local development server, run:
+Note: Check the package.json file for the Angular version and accordingly install the Node.js version.
 
-```bash
-ng serve
-```
+2) You do not need to install the dependencies below manually because package.json will be installed automatically when we run the pipeline.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+     Package							Installation
+    Angular CLI						npm ci
+    Angular Core					npm ci
+    TypeScript						npm ci
+    RxJS							    npm ci
+    Angular Build					npm ci
+    Vitest							  npm ci
+    Express						  	npm ci
 
-## Code scaffolding
+3) Install dependencies:
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+     #npm ci
 
-```bash
-ng generate component component-name
-```
+4) Testing:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+    #npm test -- --watch=false
+    
+5)  Build the application:
 
-```bash
-ng generate --help
-```
+    #npm run build
 
-## Building
+ 6. Start the Angular application:
 
-To build the project run:
+    #node dist/server/server.mjs
 
-```bash
-ng build
-```
+Note: To access the application from the browser, we need to allow in the angular.json file in the section below.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+"security": {
+  "allowedHosts": [
+  "localhost"
+]
+},
 
-## Running unit tests
+7) To access the application from browser:
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+    #http://localhost:4000
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+    
