@@ -32,6 +32,7 @@
             "outputMode": "server",
             "security": {
               "allowedHosts": [
+                "192.168.107.135",
                 "localhost"
               ]
             },
